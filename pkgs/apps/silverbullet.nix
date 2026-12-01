@@ -7,11 +7,11 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "silverbullet";
-  version = "2.11.0";
+  version = "2.12.1";
 
   src = fetchzip {
     url = "https://github.com/silverbulletmd/silverbullet/releases/download/${finalAttrs.version}/silverbullet-server-linux-x86_64.zip";
-    hash = "sha256-5P2dCP42TgK5wDaCKxYWjn/anSF2LaK1lr3yFEcD7oI=";
+    hash = "sha256-IVO3zalByEcBWWdlXjVfl4kf23lCuI8DIXNVj1XXl5Y=";
     stripRoot = false;
   };
 

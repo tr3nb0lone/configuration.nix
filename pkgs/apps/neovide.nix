@@ -9,7 +9,7 @@ let
 
   src = fetchurl {
     url = "https://github.com/neovide/neovide/releases/download/nightly/neovide.AppImage";
-    hash = "sha256-Mm4Vt6ypjTvUZnuGU0Gi4A+ZpRcnrdbBcXn2Hi6/NHA=";
+    hash = "sha256-+MbXh6dMIYAp3z0lDtUG3pEeD+RZS4b/5fFRbtuZ6rw=";
   };
 
   appimageContents = pkgs.appimageTools.extract {

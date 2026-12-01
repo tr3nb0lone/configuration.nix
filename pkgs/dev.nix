@@ -24,6 +24,7 @@
     zoxide
     sesh
     docker-compose
+    podman-compose
     git
     gh
     jdk

@@ -12,8 +12,8 @@
     inputs.dms.nixosModules.dank-material-shell
   ];
 
-  # security.pki.certificateFiles = [ ./mssp-dev-ca.crt ];
   hardware.enableAllFirmware = true;
+  # hardware.fancontrol.enable = true;
   xdg.portal.enable = true;
   xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
 
@@ -347,7 +347,6 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
-    inputs.awww.packages.${pkgs.stdenv.hostPlatform.system}.awww
     claude-desktop
 
     kitty

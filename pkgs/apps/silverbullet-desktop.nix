@@ -22,7 +22,7 @@ let
 
   src = fetchurl {
     url = "https://release.silverbullet.md/electron/artifacts/2.12.1/linux/x64/SilverBullet-${version}-linux-x86_64.AppImage";
-    hash = "sha256-GtiLG6cnZIwwMGjINYEzboCTi+0weUX7zvrtmgA7y4c=";
+    hash = "sha256-cg6PDGRxi+NNGX4CJGnBX+/wuSXJ/8vP3wboWjONd28=";
   };
 in
 appimageTools.wrapType2 rec {
