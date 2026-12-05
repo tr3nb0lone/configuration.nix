@@ -7,7 +7,7 @@
 
 let
   pname = "silverbullet-desktop";
-  version = "2.12.1";
+  version = "3.0.1";
 
   desktopItem = makeDesktopItem {
     name = pname;
@@ -21,8 +21,8 @@ let
   };
 
   src = fetchurl {
-    url = "https://release.silverbullet.md/electron/artifacts/2.12.1/linux/x64/SilverBullet-${version}-linux-x86_64.AppImage";
-    hash = "sha256-cg6PDGRxi+NNGX4CJGnBX+/wuSXJ/8vP3wboWjONd28=";
+    url = "https://release.silverbullet.md/electron/artifacts/${version}/linux/x64/SilverBullet-${version}-linux-x86_64.AppImage";
+    hash = "sha256-bLKi9nct+kPajhgtWiiAX9J6OD8bPaAsFyuZiKlPF5g=";
   };
 in
 appimageTools.wrapType2 rec {
