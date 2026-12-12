@@ -22,7 +22,7 @@
     ghostty
     fzf
     zoxide
-    sesh
+    skopeo
     docker-compose
     podman-compose
     git
