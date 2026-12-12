@@ -73,9 +73,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # misc:
-    awww.url = "git+https://codeberg.org/LGFae/awww";
-
     # hermes:
     hermes-agent.url = "github:NousResearch/hermes-agent";
 
