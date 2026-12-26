@@ -27,6 +27,7 @@
     podman-compose
     git
     gh
+    glab
     jdk
 
     # DB related:
