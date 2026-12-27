@@ -1,0 +1,15 @@
+[submodule "dots/nvim"]
+	path = dots/nvim
+	url = https://github.com/tr3nb0lone/nvim.git
+[submodule "dots/tmux/plugins/tmux-frost"]
+	path = dots/tmux/plugins/tmux-frost
+	url = https://github.com/clanghans/tmux-frost.git
+[submodule "dots/tmux/plugins/tmux-fzf"]
+	path = dots/tmux/plugins/tmux-fzf
+	url = https://github.com/sainnhe/tmux-fzf.git
+[submodule "dots/tmux/plugins/tmux-logging"]
+	path = dots/tmux/plugins/tmux-logging
+	url = https://github.com/tmux-plugins/tmux-logging.git
+[submodule "dots/tmux/plugins/tmux-sensible"]
+	path = dots/tmux/plugins/tmux-sensible
+	url = https://github.com/tmux-plugins/tmux-sensible.git

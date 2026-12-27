@@ -28,9 +28,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # Mod spotify.
-    spicetify-nix.url = "github:Gerg-L/spicetify-nix";
-
     # https://github.com/thiagokokada/nix-alien
     nix-alien = {
       url = "github:thiagokokada/nix-alien";
@@ -73,11 +70,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # hermes:
-    hermes-agent.url = "github:NousResearch/hermes-agent";
-
     # claude:
     claude-desktop.url = "github:aaddrick/claude-desktop-debian";
+
+    # nib
+    nib.url = "github:manic-systems/nib";
   };
 
   outputs =
@@ -87,14 +84,13 @@
       nix-ld,
       home-manager,
       flake-parts,
-      spicetify-nix,
       nixos-hardware,
       nix-gaming,
       neovim-nightly-overlay,
       systems,
-      hermes-agent,
       claude-desktop,
       go-overlay,
+      nib,
       quickshell,
       ...
     }@inputs:
@@ -144,13 +140,10 @@
       nixosConfigurations = {
         # per-host config:
         thinkpad = mkHost "thinkpad" [
-          spicetify-nix.nixosModules.spicetify
           nix-ld.nixosModules.nix-ld
-          hermes-agent.nixosModules.default
         ];
 
         beta = mkHost "beta" [
-          spicetify-nix.nixosModules.spicetify
           nix-ld.nixosModules.nix-ld
         ];
 

@@ -50,8 +50,8 @@ in
       settings.user.name = "tr3nb0lone";
       settings.user.email = "tr3nacetate@proton.me";
       settings.url = {
-        "ssh://git@github.com/tr3nb0lone/*" = {
-          insteadOf = "https://github.com/tr3nb0lone/*";
+        "ssh://git@github.com/tr3nb0lone/" = {
+          insteadOf = "https://github.com/tr3nb0lone/";
         };
       };
     };
@@ -74,7 +74,10 @@ in
 
     zsh = {
       enable = true;
-      initContent = "unalias gau gf ";
+      initContent = ''
+        unalias gau gf
+        bindkey -s '^f' 'sessionizer.sh\n'
+      '';
       oh-my-zsh = {
         enable = true;
         plugins = [
@@ -140,14 +143,6 @@ in
         #   BrowserType = "Firefox";
         # };
       };
-    };
-
-    # nix-index:
-    nix-index = {
-      enable = true;
-      enableZshIntegration = true;
-      enableBashIntegration = true;
-
     };
 
     burp = {
@@ -294,10 +289,7 @@ in
     };
 
     gtk3.extraConfig = {
-      Settings = ''
-                gtk-application-prefer-dark-theme=1
-        	gtk-theme-name="Orchis-Purple-Dark"
-      '';
+      gtk-application-prefer-dark-theme = 1;
     };
   };
 
@@ -340,7 +332,6 @@ in
     bash-language-server
     lua-language-server
     markdown-oxide
-    nil
     vscode-json-languageserver
     rust-analyzer
 
